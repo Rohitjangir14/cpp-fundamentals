@@ -1,13 +1,18 @@
-#include<bits/stdc++.h>
- using namespace std;
- int main (){
-    int x = 10; // for integer
-    long x = 10000;
-    long long x = 10000000000;
-    float x = 10.534343; // for decimal numbers
-    double x = 10.32094;
-    double long x = 10.34384;
-    cout << " The values of x are:" << endl;
-    
-  return 0;  
- }// these are the examples but the code will not run because value of x has been declared multiple times.
+#include <iostream>
+
+int main() {
+    int integer = 10;
+    long long_integer = 10000L;
+    long long wide_integer = 10000000000LL;
+    float decimal = 10.534343f;
+    double precise_decimal = 10.32094;
+    long double extended_decimal = 10.34384L;
+
+    std::cout << "int: " << integer << '\n'
+              << "long: " << long_integer << '\n'
+              << "long long: " << wide_integer << '\n'
+              << "float: " << decimal << '\n'
+              << "double: " << precise_decimal << '\n'
+              << "long double: " << extended_decimal << '\n';
+    return 0;
+}

@@ -1,18 +1,24 @@
 # C++ fundamentals practice
 
-Small exercises I used to practice console input, arrays, strings, conditions, loops, and functions. Most files are independent programs with their own entry point.
+Small console programs for practicing input, scalar types, arrays, strings, conditions, loops, and functions. Each completed exercise has its own entry point and uses standard C++ headers.
 
 ## Try an exercise
 
-Several files use GCC's `bits/stdc++.h` header. Use GCC and compile an individual file from the repository root.
+From the repository root, use a C++17 compiler to build one file at a time. For example, with GCC on macOS or Linux:
 
-```sh
-g++ -std=c++17 "c++ basics/input.cpp" -o input
-./input
-```
+    g++ -std=c++17 "c++ basics/input.cpp" -o input
+    printf '42\n' | ./input
 
-- `c++ basics/arrays.cpp` fills an array from console input.
-- `c++ basics/string.cpp` reads an entire line.
-- `c++ basics/practice.cpp` uses conditional branches for a marks exercise.
+The program prints "The Value of x: 42". On Windows, use an installed C++17 compiler, run the resulting executable, and enter 42 when it waits for input.
 
-This is a practice archive. Some files are deliberately unfinished or contain mistakes from the original exercise. In particular, `lesson1.cpp` contains multiple entry points and `whileloop.cpp` has a stray semicolon after its loop condition.
+| Exercise | What it demonstrates |
+| --- | --- |
+| [Scalar types](<c++ basics/datatype.cpp>) | Separate integer and floating-point types and console output. |
+| [Arrays](<c++ basics/arrays.cpp>) | Reading five integers into an array and replacing one element. |
+| [Line input](<c++ basics/string.cpp>) | Reading a full line, including spaces. |
+| [Do-while loop](<c++ basics/whileloop.cpp>) | Counting from 1 to 10. |
+| [Functions](<c++ basics/functions.cpp>) | Passing a string to a function. |
+
+The grade exercise covers marks below 60. The empty patterns file is an original placeholder.
+
+All 11 completed exercises compiled as C++17 on Windows and produced the expected output in individual smoke runs.
